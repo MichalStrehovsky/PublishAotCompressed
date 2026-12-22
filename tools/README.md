@@ -1,3 +1,3 @@
 # UPX binaries
 
-https://github.com/upx/upx/releases/tag/v4.2.4
+https://github.com/upx/upx/releases/tag/v5.3.1
